@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the accompanying paper."
+title: "UASE"
+type: software
+authors:
+  - family-names: Qin
+    given-names: Ruicong
+  - family-names: Ma
+    given-names: Zhanhong
+repository-code: "https://github.com/A-bowl/UASE"

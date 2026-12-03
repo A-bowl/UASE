@@ -1,0 +1,8 @@
+numpy
+matplotlib
+pandas
+scipy
+cmaps
+sympy
+rasterio
+mpmath
